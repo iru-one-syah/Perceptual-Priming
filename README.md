@@ -16,7 +16,7 @@ Does the degraded speech sound clearer after hearing its clear version?
 
 For the local demo, download the repository and open `index.html` in your browser. The first and third presentations use the same recording. If the WAV files are not present, generate them using the Python script below.
 
-[Try the online listening demo](https://iru-one-syah.github.io/Perceptual-Priming/index.html)
+[Try the online listening demo](https://iru-one-syah.github.io/Perceptual-Priming/)
 
 ## Files
 
