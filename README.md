@@ -6,6 +6,8 @@ This repository provides a listening demonstration and a simple Python script fo
 
 ## Listening demo
 
+[Try the online listening demo](https://iru-one-syah.github.io/Perceptual-Priming/)
+
 Listen in the following order at a comfortable volume:
 
 1. Noise-vocoded speech
@@ -15,8 +17,6 @@ Listen in the following order at a comfortable volume:
 Does the degraded speech sound clearer after hearing its clear version?
 
 For the local demo, download the repository and open `index.html` in your browser. The first and third presentations use the same recording. If the WAV files are not present, generate them using the Python script below.
-
-[Try the online listening demo](https://iru-one-syah.github.io/Perceptual-Priming/)
 
 ## Files
 
