@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Perceptual Priming Demo</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, sans-serif; color: #1b2637; background: #f6f8fb; }
+    body { margin: 0; }
+    main { max-width: 680px; margin: 64px auto; padding: 0 20px; }
+    h1 { font-size: clamp(1.8rem, 5vw, 2.4rem); line-height: 1.15; margin-bottom: .6rem; }
+    p { line-height: 1.6; }
+    section { background: white; border: 1px solid #dbe3ed; border-radius: 12px; padding: 20px; margin: 16px 0; }
+    h2 { margin: 0 0 8px; font-size: 1.15rem; }
+    audio { width: 100%; display: block; }
+    footer { color: #46586c; font-size: .75rem; margin-top: 18px; }
+    a { color: #1455a0; }
+    @media (max-width: 520px) { main { margin: 32px auto; } section { padding: 16px; } }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Perceptual Priming Demo</h1>
+  <p>Listen in order at a comfortable volume.</p>
+
+  <section>
+    <h2>1. Degraded speech</h2>
+    <audio controls preload="metadata" aria-label="First degraded speech">
+      <source src="WAVs/01_Noise_Vocoded.wav" type="audio/wav">
+      <a href="WAVs/01_Noise_Vocoded.wav">Open degraded speech</a>
+    </audio>
+  </section>
+
+  <section>
+    <h2>2. Clear speech</h2>
+    <audio controls preload="metadata" aria-label="Clear speech">
+      <source src="WAVs/02_Clear_Speech.wav" type="audio/wav">
+      <a href="WAVs/02_Clear_Speech.wav">Open clear speech</a>
+    </audio>
+  </section>
+
+  <section>
+    <h2>3. Degraded speech again</h2>
+    <audio controls preload="metadata" aria-label="Second degraded speech">
+      <source src="WAVs/01_Noise_Vocoded.wav" type="audio/wav">
+      <a href="WAVs/01_Noise_Vocoded.wav">Open degraded speech</a>
+    </audio>
+  </section>
+
+  <p>Steps 1 and 3 use the same recording.</p>
+  <footer>
+    Japanese speech synthesized using <a href="https://voicevox.hiroshiba.jp/product/aoyama_ryusei/">VOICEVOX:青山龍星</a>
+  </footer>
+</main>
+<script>
+  // Prevent recordings from playing at the same time.
+  const players = document.querySelectorAll("audio");
+  players.forEach(player => {
+    player.addEventListener("play", () => {
+      players.forEach(other => {
+        if (other !== player) other.pause();
+      });
+    });
+  });
+</script>
+</body>
+</html>
